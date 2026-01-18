@@ -6,7 +6,7 @@ This has been rewritten from scratch to take advantage of and to make it (hopefu
 
 # Running the project
 
-You can see a live demo of this project [here](https://reactivities-course.azurewebsites.net/).
+You can see a live demo of this project [here](https://reactivities.trycatchlearn.com/).
 
 To get into the app you will need to sign up with a valid email account or just use GitHub login as email verification is part of the app functionality in the published version of the app.   
 
